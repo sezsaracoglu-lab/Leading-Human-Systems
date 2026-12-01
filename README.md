@@ -194,7 +194,21 @@ This space contains my course notes, practical assignments, statistical exercise
 - [Videos · T1 M1-1 ICAP, M1-2 Brod, M1-3 Gerbier & Toppino](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/#videos)
 - [▶ Educational Psychology playlist on YouTube](https://www.youtube.com/playlist?list=PLIfgLNbeNTOE)
 
-**Themes 2 to 8 · Meetings 2 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
+**Theme 2 · Motivation**
+
+- [Theme 2 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme2/)
+
+**Theme 3 · Self-regulation and metacognition**
+
+- [Theme 3 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme3/)
+- [Compare and apply · case clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme3/#apply)
+
+**Theme 4 · Digital learning**
+
+- [Theme 4 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/)
+- [1 · Media multitasking and academic performance (May & Elder, 2018)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#r-mm-1)
+
+**Themes 5 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
 
 **Practice Exams**
 
