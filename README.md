@@ -207,6 +207,9 @@ This space contains my course notes, practical assignments, statistical exercise
 
 - [Theme 4 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/)
 - [1 · Media multitasking and academic performance (May & Elder, 2018)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#r-mm-1)
+- [2 · Cell phone use and self-regulation (Joshi, Woodward & Woltering, 2023)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#r-cpu-1)
+- [3 · Self-control and smartphone use (Troll, Friese & Loschelder, 2021)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#r-sc-1)
+- [Compare and apply · guidelines · case clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#apply)
 
 **Themes 5 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
 
@@ -215,6 +218,7 @@ This space contains my course notes, practical assignments, statistical exercise
 - [★ High-yield 1 · Cases, figures and tables (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hy1)
 - [★ High-yield 2 · Theory (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hy2)
 - [Theme 1 · Learning strategies (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1)
+- [Theme 4 · Digital learning (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4s1)
 
 ## World of Work
 
