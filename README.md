@@ -215,6 +215,9 @@ This space contains my course notes, practical assignments, statistical exercise
 
 - [Theme 5 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/)
 - [1 · Stimulating inference-making when reading and listening (van Zeijts et al., 2024)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#r-inf-1)
+- [2 · The iLC framework and visual narratives (Kendeou et al., 2020)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#r-ilc-1)
+- [3 · Audio-support and dyslexia (Knoop-van Campen et al., 2022)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#r-aud-1)
+- [Compare and apply · iLC verdict · support plans · case clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#apply)
 
 **Themes 6 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
 
@@ -224,6 +227,7 @@ This space contains my course notes, practical assignments, statistical exercise
 - [★ High-yield 2 · Theory (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hy2)
 - [Theme 1 · Learning strategies (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1)
 - [Theme 4 · Digital learning (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4s1)
+- [Meeting 5 · Reading comprehension (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t5s1)
 
 ## World of Work
 
