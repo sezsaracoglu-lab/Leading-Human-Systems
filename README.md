@@ -211,7 +211,12 @@ This space contains my course notes, practical assignments, statistical exercise
 - [3 · Self-control and smartphone use (Troll, Friese & Loschelder, 2021)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#r-sc-1)
 - [Compare and apply · guidelines · case clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme4/#apply)
 
-**Themes 5 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
+**Theme 5 · Reading comprehension**
+
+- [Theme 5 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/)
+- [1 · Stimulating inference-making when reading and listening (van Zeijts et al., 2024)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#r-inf-1)
+
+**Themes 6 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
 
 **Practice Exams**
 
