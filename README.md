@@ -219,7 +219,8 @@ This space contains my course notes, practical assignments, statistical exercise
 - [3 · Audio-support and dyslexia (Knoop-van Campen et al., 2022)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#r-aud-1)
 - [Compare and apply · iLC verdict · support plans · case clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme5/#apply)
 
-**Themes 6 to 8** · [coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
+**Themes 6 to 8**
+- [Coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
 
 **Practice Exams**
 
