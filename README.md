@@ -186,11 +186,10 @@ This space contains my course notes, practical assignments, statistical exercise
 
 - [Start here · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/)
 - [1 · The ICAP Framework (Chi & Wylie, 2014)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/#icap-1)
-- [2 · Generative Learning: Which Strategies for What Age? (Brod, 2021)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/v1.html#gls-1)
-- [3 · The Effect of Distributed Practice (Gerbier & Toppino, 2015)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/v1.html#dp-1)
-- [Meeting 1 learning goals](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/v1.html#lg)
-- [The case · design the study app](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/v1.html#case)
-- [In a nutshell · visual deck per reading](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/v1.html#nut)
+- [2 · Generative Learning: Which Strategies for What Age? (Brod, 2021)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/#gls-1)
+- [3 · The Effect of Distributed Practice (Gerbier & Toppino, 2015)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/#dp-1)
+- [Compare and apply · the learning goals, design the study app, design clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/#apply)
+- [In a nutshell · visual deck per reading (earlier version)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/v1.html#nut)
 - [Videos · T1 M1-1 ICAP, M1-2 Brod, M1-3 Gerbier & Toppino](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme1/#videos)
 - [▶ Educational Psychology playlist on YouTube](https://www.youtube.com/playlist?list=PLIfgLNbeNTOE)
 
