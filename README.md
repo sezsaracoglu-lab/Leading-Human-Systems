@@ -196,6 +196,9 @@ This space contains my course notes, practical assignments, statistical exercise
 **Theme 2 · Motivation**
 
 - [Theme 2 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme2/)
+- [Word summary · Reading 1 Motivation (Linnenbrink-Garcia & Patall)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme2/Theme2_Reading1_Motivation_Summary.docx)
+- [Word summary · Reading 2 SDT (Ryan & Deci)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme2/Theme2_Reading2_SDT_Intrinsic_Extrinsic_Summary.docx)
+- [Word summary · Reading 3 Instructional practices (Patall et al.)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme2/Theme2_Reading3_Instructional_Practices_Summary.docx)
 
 **Theme 3 · Self-regulation and metacognition**
 
