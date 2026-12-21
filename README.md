@@ -226,8 +226,9 @@ This space contains my course notes, practical assignments, statistical exercise
 
 **Practice Exams**
 
-- [★ High-yield 1 · Cases, figures and tables (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hy1)
-- [★ High-yield 2 · Theory (25 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hy2)
+- [★ High-yield · Theme 1 · Set A (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt1a)
+- [★ High-yield · Theme 1 · Set B (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt1b)
+- [★ High-yield · Theme 2 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt2)
 - [Theme 1 · Learning strategies (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1)
 - [Theme 1 · Reading 1 · ICAP (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r1)
 - [Theme 1 · Reading 2 · Generative learning by age (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r2)
