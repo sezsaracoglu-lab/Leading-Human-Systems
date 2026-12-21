@@ -230,6 +230,7 @@ This space contains my course notes, practical assignments, statistical exercise
 - [★ High-yield · Theme 1 · Set B (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt1b)
 - [★ High-yield · Theme 2 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt2)
 - [★ High-yield · Theme 3 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt3)
+- [★ High-yield · Theme 4 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt4)
 - [Theme 1 · Learning strategies (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1)
 - [Theme 1 · Reading 1 · ICAP (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r1)
 - [Theme 1 · Reading 2 · Generative learning by age (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r2)
@@ -243,6 +244,9 @@ This space contains my course notes, practical assignments, statistical exercise
 - [Theme 3 · Reading 2 · Self-regulated learning in reading (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t3r2)
 - [Theme 3 · Reading 3 · Social cognitive perspective (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t3r3)
 - [Theme 4 · Digital learning (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4s1)
+- [Theme 4 · Reading 1 · Media multitasking review (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4r1)
+- [Theme 4 · Reading 2 · Cell phone use and grades (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4r2)
+- [Theme 4 · Reading 3 · Self-control and smartphone use (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4r3)
 - [Meeting 5 · Reading comprehension (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t5s1)
 
 ## World of Work
