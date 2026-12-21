@@ -232,6 +232,10 @@ This space contains my course notes, practical assignments, statistical exercise
 - [Theme 1 · Reading 1 · ICAP (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r1)
 - [Theme 1 · Reading 2 · Generative learning by age (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r2)
 - [Theme 1 · Reading 3 · Distributed practice (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r3)
+- [Theme 2 · Motivation (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t2)
+- [Theme 2 · Reading 1 · Motivation theories (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t2r1)
+- [Theme 2 · Reading 2 · Self-determination theory (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t2r2)
+- [Theme 2 · Reading 3 · Instructional practices (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t2r3)
 - [Theme 4 · Digital learning (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t4s1)
 - [Meeting 5 · Reading comprehension (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t5s1)
 
