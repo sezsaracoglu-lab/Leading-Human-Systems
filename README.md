@@ -225,7 +225,12 @@ This space contains my course notes, practical assignments, statistical exercise
 
 - [Theme 6 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/)
 - [1 · Inclusion for children with SEN: how can psychology help? (Lambert & Frederickson, 2023)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/#r-inc-1)
+- [2 · The value of contact: unpacking Allport's contact theory (McKay, 2018)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/#r-con-1)
+- [3 · Contact and information: a systematic review (Rademaker et al., 2020)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/#r-sys-1)
+- [Compare and apply · six questions · case clinic](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/#apply)
 - [Word summary · Reading 1 Inclusion for children with SEN](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/Theme6_Reading1_Inclusion_SEN_Summary.docx)
+- [Word summary · Reading 2 The value of contact (McKay)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/Theme6_Reading2_Value_of_Contact_Summary.docx)
+- [Word summary · Reading 3 Contact and information review (Rademaker et al.)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/Theme6_Reading3_Contact_Information_Review_Summary.docx)
 
 **Themes 7 and 8**
 - [Coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
@@ -238,6 +243,7 @@ This space contains my course notes, practical assignments, statistical exercise
 - [★ High-yield · Theme 3 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt3)
 - [★ High-yield · Theme 4 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt4)
 - [★ High-yield · Meeting 5 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt5)
+- [★ High-yield · Meeting 6 (25 questions, blended)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#hyt6)
 - [Theme 1 · Learning strategies (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1)
 - [Theme 1 · Reading 1 · ICAP (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r1)
 - [Theme 1 · Reading 2 · Generative learning by age (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t1r2)
@@ -258,6 +264,10 @@ This space contains my course notes, practical assignments, statistical exercise
 - [Meeting 5 · Reading 1 · Questioning while reading and listening (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t5r1)
 - [Meeting 5 · Reading 2 · The iLC framework (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t5r2)
 - [Meeting 5 · Reading 3 · Audio-support and dyslexia (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t5r3)
+- [Meeting 6 · Inclusive education (2 sets of 25)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t6s1)
+- [Meeting 6 · Reading 1 · Inclusion for children with SEN (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t6r1)
+- [Meeting 6 · Reading 2 · The value of contact (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t6r2)
+- [Meeting 6 · Reading 3 · Contact and information review (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t6r3)
 
 ## World of Work
 
