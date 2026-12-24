@@ -269,6 +269,10 @@ This space contains my course notes, practical assignments, statistical exercise
 - [Meeting 6 · Reading 2 · The value of contact (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t6r2)
 - [Meeting 6 · Reading 3 · Contact and information review (20 questions)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-exams/#t6r3)
 
+**Gemini Practice Exams**
+
+- [Theme 3 · Self-regulation · Gemini sets 1–3 (3 sets of 25, checked)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-gemini/#t3)
+
 ## World of Work
 
 ### Start here
