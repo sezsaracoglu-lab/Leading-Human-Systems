@@ -232,7 +232,14 @@ This space contains my course notes, practical assignments, statistical exercise
 - [Word summary · Reading 2 The value of contact (McKay)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/Theme6_Reading2_Value_of_Contact_Summary.docx)
 - [Word summary · Reading 3 Contact and information review (Rademaker et al.)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme6/Theme6_Reading3_Contact_Information_Review_Summary.docx)
 
-**Themes 7 and 8**
+**Theme 7 · Classroom assessment**
+
+- [Theme 7 start · the theme as one story](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme7/)
+- [1 · The role of assessment in teaching and learning (McMillan, 2017, pp. 1–14)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme7/#r-mc-1)
+- [Word · Exam notes, whole theme (professor's lecture notes)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme7/Theme7_Classroom_Assessment_Lecture_Notes_for_the_Exam.docx)
+- [Word summary · Reading 1 The role of assessment (McMillan)](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-theme7/Theme7_Reading1_Role_of_Assessment_Summary.docx)
+
+**Theme 8**
 - [Coming soon](https://sezsaracoglu-lab.github.io/dashshboard-/edpsy-course/#soon)
 
 **Practice Exams**
